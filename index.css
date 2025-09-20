@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+h1 {
+    font-family: karla ,sans-serif;
+    color: #fff;
+}
+p{
+    color: grey;
+    font-weight: medium;
+    font-style: karla sans-serif;
+}
+.highlight {
+    color: #10B981;
+}   
+.container {
+    
+    background-color: #1F2937;
+    width: 400px;
+    height: 300px;
+    padding: 20px 50px;
+    margin: 10px auto;
+ 
+   
+}
+.main-btn {
+    background-color: #10B981;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+.sec-btn {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.password-btns {
+    margin-top: 20px;
+    background-color: #374151;
+    color:#10B981;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size:12px;
+    height: ;
+    border-radius: 5px;
+    width: 170px;
+    height:auto ;
+
+    
+}
+
+hr{
+    margin-top: 20px;
+    border: 0;
+    border-top: 1px solid #374151;
+}
